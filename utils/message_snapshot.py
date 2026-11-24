@@ -210,7 +210,8 @@ def _serialize_request_message(
         'persisted_message_id': message_id,
         'provider_id': provider_id,
         'model_id': model_id,
-        'created_time': message.parts[0].timestamp,
+        # 请求时间属于消息本身，部分请求部件（如指令基线）没有 timestamp 属性。
+        'created_time': message.timestamp,
         'message_index': message_index,
         'message_type': (
             AIBuddyChatMessageType(message.state) if message.state != 'complete' else AIBuddyChatMessageType.normal

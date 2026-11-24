@@ -2,6 +2,9 @@ insert into sys_menu (id, title, name, path, sort, icon, type, component, perms,
 values (2147098509659213824, 'ai-buddy.menu', 'PluginAIBuddy', '/plugins/ai-buddy', 11, 'tabler:robot', 0, null, null, 1, 1, 1, '', null, null, now(), null);
 
 insert into sys_menu (id, title, name, path, sort, icon, type, component, perms, status, display, cache, link, remark, parent_id, created_time, updated_time)
+values (2147098509659213950, 'ai.chat', 'AIBuddyChat', '/plugins/ai-buddy/chat', 0, 'ri:chat-ai-line', 1, '/plugins/ai-buddy/views/chat/index', null, 1, 1, 1, '', null, 2147098509659213824, now(), null);
+
+insert into sys_menu (id, title, name, path, sort, icon, type, component, perms, status, display, cache, link, remark, parent_id, created_time, updated_time)
 values
 (2147098509659213839, 'ai-buddy.default_model', 'AIBuddyDefaultModel', '/plugins/ai-buddy/default-model', 1, 'carbon:model-alt', 1, '/plugins/ai-buddy/views/default-model/index', 'ai:provider:list,ai:model:list', 1, 1, 1, '', null, 2147098509659213824, now(), null),
 (2147098509659213826, 'ai-buddy.model', 'AIBuddyModelService', '/plugins/ai-buddy/model-service', 2, 'carbon:model-alt', 1, '/plugins/ai-buddy/views/model-service/index', 'ai:provider:list,ai:model:list', 1, 1, 1, '', null, 2147098509659213824, now(), null),
